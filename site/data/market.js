@@ -1,5 +1,5 @@
 window.MARKET_DATA = {
-  "generated_at": "2026-12-10T08:02:37+00:00",
+  "generated_at": "2026-12-11T07:56:20+00:00",
   "demo": false,
   "series": [
     {
@@ -496,8 +496,8 @@ window.MARKET_DATA = {
           "mass_t": 27514.414
         }
       ],
-      "last_success": "2026-12-10T08:02:37+00:00",
-      "checked_at": "2026-12-10T08:02:37+00:00",
+      "last_success": "2026-12-11T07:56:20+00:00",
+      "checked_at": "2026-12-11T07:56:20+00:00",
       "status": "ok",
       "error": null
     },
@@ -995,8 +995,8 @@ window.MARKET_DATA = {
           "mass_t": 25463.833
         }
       ],
-      "last_success": "2026-12-10T08:02:37+00:00",
-      "checked_at": "2026-12-10T08:02:37+00:00",
+      "last_success": "2026-12-11T07:56:20+00:00",
+      "checked_at": "2026-12-11T07:56:20+00:00",
       "status": "ok",
       "error": null
     },
@@ -1494,8 +1494,8 @@ window.MARKET_DATA = {
           "mass_t": 23478.466
         }
       ],
-      "last_success": "2026-12-10T08:02:37+00:00",
-      "checked_at": "2026-12-10T08:02:37+00:00",
+      "last_success": "2026-12-11T07:56:20+00:00",
+      "checked_at": "2026-12-11T07:56:20+00:00",
       "status": "ok",
       "error": null
     },
@@ -1993,8 +1993,8 @@ window.MARKET_DATA = {
           "mass_t": 24720.551
         }
       ],
-      "last_success": "2026-12-10T08:02:37+00:00",
-      "checked_at": "2026-12-10T08:02:37+00:00",
+      "last_success": "2026-12-11T07:56:20+00:00",
+      "checked_at": "2026-12-11T07:56:20+00:00",
       "status": "ok",
       "error": null
     },
@@ -2492,8 +2492,8 @@ window.MARKET_DATA = {
           "mass_t": 11097.612
         }
       ],
-      "last_success": "2026-12-10T08:02:37+00:00",
-      "checked_at": "2026-12-10T08:02:37+00:00",
+      "last_success": "2026-12-11T07:56:20+00:00",
+      "checked_at": "2026-12-11T07:56:20+00:00",
       "status": "ok",
       "error": null
     },
@@ -2864,8 +2864,8 @@ window.MARKET_DATA = {
           "flag": "i"
         }
       ],
-      "last_success": "2026-12-10T08:02:37+00:00",
-      "checked_at": "2026-12-10T08:02:37+00:00",
+      "last_success": "2026-12-11T07:56:20+00:00",
+      "checked_at": "2026-12-11T07:56:20+00:00",
       "status": "ok",
       "error": null
     },
@@ -3236,8 +3236,8 @@ window.MARKET_DATA = {
           "flag": "i"
         }
       ],
-      "last_success": "2026-12-10T08:02:37+00:00",
-      "checked_at": "2026-12-10T08:02:37+00:00",
+      "last_success": "2026-12-11T07:56:20+00:00",
+      "checked_at": "2026-12-11T07:56:20+00:00",
       "status": "ok",
       "error": null
     },
@@ -3258,7 +3258,7 @@ window.MARKET_DATA = {
       "stale_days": 80,
       "points": [],
       "last_success": null,
-      "checked_at": "2026-12-10T08:02:37+00:00",
+      "checked_at": "2026-12-11T07:56:20+00:00",
       "status": "missing",
       "error": "Aucune observation exploitable"
     },
@@ -3629,8 +3629,8 @@ window.MARKET_DATA = {
           "flag": "i"
         }
       ],
-      "last_success": "2026-12-10T08:02:37+00:00",
-      "checked_at": "2026-12-10T08:02:37+00:00",
+      "last_success": "2026-12-11T07:56:20+00:00",
+      "checked_at": "2026-12-11T07:56:20+00:00",
       "status": "ok",
       "error": null
     },
@@ -4001,8 +4001,8 @@ window.MARKET_DATA = {
           "flag": "i"
         }
       ],
-      "last_success": "2026-12-10T08:02:37+00:00",
-      "checked_at": "2026-12-10T08:02:37+00:00",
+      "last_success": "2026-12-11T07:56:20+00:00",
+      "checked_at": "2026-12-11T07:56:20+00:00",
       "status": "ok",
       "error": null
     },
@@ -4373,8 +4373,8 @@ window.MARKET_DATA = {
           "flag": "i"
         }
       ],
-      "last_success": "2026-12-10T08:02:37+00:00",
-      "checked_at": "2026-12-10T08:02:37+00:00",
+      "last_success": "2026-12-11T07:56:20+00:00",
+      "checked_at": "2026-12-11T07:56:20+00:00",
       "status": "ok",
       "error": null
     },
@@ -4745,8 +4745,8 @@ window.MARKET_DATA = {
           "flag": "i"
         }
       ],
-      "last_success": "2026-12-10T08:02:37+00:00",
-      "checked_at": "2026-12-10T08:02:37+00:00",
+      "last_success": "2026-12-11T07:56:20+00:00",
+      "checked_at": "2026-12-11T07:56:20+00:00",
       "status": "ok",
       "error": null
     },
@@ -5117,8 +5117,8 @@ window.MARKET_DATA = {
           "flag": "i"
         }
       ],
-      "last_success": "2026-12-10T08:02:37+00:00",
-      "checked_at": "2026-12-10T08:02:37+00:00",
+      "last_success": "2026-12-11T07:56:20+00:00",
+      "checked_at": "2026-12-11T07:56:20+00:00",
       "status": "ok",
       "error": null
     },
@@ -5489,8 +5489,8 @@ window.MARKET_DATA = {
           "flag": "i"
         }
       ],
-      "last_success": "2026-12-10T08:02:37+00:00",
-      "checked_at": "2026-12-10T08:02:37+00:00",
+      "last_success": "2026-12-11T07:56:20+00:00",
+      "checked_at": "2026-12-11T07:56:20+00:00",
       "status": "ok",
       "error": null
     },
@@ -12966,7 +12966,7 @@ window.MARKET_DATA = {
         }
       ],
       "last_success": "2026-11-27T17:31:38+00:00",
-      "checked_at": "2026-12-10T08:02:37+00:00",
+      "checked_at": "2026-12-11T07:56:20+00:00",
       "status": "cached",
       "error": "Requete impossible: The read operation timed out"
     },
@@ -20594,10 +20594,15 @@ window.MARKET_DATA = {
           "date": "2026-12-09",
           "value": 1.088,
           "flag": "A"
+        },
+        {
+          "date": "2026-12-10",
+          "value": 1.0855,
+          "flag": "A"
         }
       ],
-      "last_success": "2026-12-10T08:02:37+00:00",
-      "checked_at": "2026-12-10T08:02:37+00:00",
+      "last_success": "2026-12-11T07:56:20+00:00",
+      "checked_at": "2026-12-11T07:56:20+00:00",
       "status": "ok",
       "error": null
     },
@@ -28225,10 +28230,15 @@ window.MARKET_DATA = {
           "date": "2026-12-09",
           "value": 7.2617,
           "flag": "A"
+        },
+        {
+          "date": "2026-12-10",
+          "value": 7.2427,
+          "flag": "A"
         }
       ],
-      "last_success": "2026-12-10T08:02:37+00:00",
-      "checked_at": "2026-12-10T08:02:37+00:00",
+      "last_success": "2026-12-11T07:56:20+00:00",
+      "checked_at": "2026-12-11T07:56:20+00:00",
       "status": "ok",
       "error": null
     }

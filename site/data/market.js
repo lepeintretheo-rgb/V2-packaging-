@@ -1,5 +1,5 @@
 window.MARKET_DATA = {
-  "generated_at": "2026-12-16T07:01:37+00:00",
+  "generated_at": "2026-12-17T07:03:21+00:00",
   "demo": false,
   "series": [
     {
@@ -483,21 +483,28 @@ window.MARKET_DATA = {
         },
         {
           "date": "2026-07-01",
-          "value": 1545.46,
+          "value": 1545.56,
           "flag": "",
-          "trade_eur": 63638433.0,
-          "mass_t": 41177.723
+          "trade_eur": 63647008.0,
+          "mass_t": 41180.455
         },
         {
           "date": "2026-08-01",
-          "value": 1567.28,
+          "value": 1566.42,
           "flag": "",
-          "trade_eur": 43122928.0,
-          "mass_t": 27514.414
+          "trade_eur": 43216519.0,
+          "mass_t": 27589.27
+        },
+        {
+          "date": "2026-09-01",
+          "value": 1434.65,
+          "flag": "",
+          "trade_eur": 55363990.0,
+          "mass_t": 38590.590000000004
         }
       ],
-      "last_success": "2026-12-16T07:01:37+00:00",
-      "checked_at": "2026-12-16T07:01:37+00:00",
+      "last_success": "2026-12-17T07:03:21+00:00",
+      "checked_at": "2026-12-17T07:03:21+00:00",
       "status": "ok",
       "error": null
     },
@@ -989,14 +996,21 @@ window.MARKET_DATA = {
         },
         {
           "date": "2026-08-01",
-          "value": 1451.39,
+          "value": 1450.5,
           "flag": "",
-          "trade_eur": 36958023.0,
-          "mass_t": 25463.833
+          "trade_eur": 37006980.0,
+          "mass_t": 25513.333
+        },
+        {
+          "date": "2026-09-01",
+          "value": 1394.2,
+          "flag": "",
+          "trade_eur": 58846539.0,
+          "mass_t": 42208.139
         }
       ],
-      "last_success": "2026-12-16T07:01:37+00:00",
-      "checked_at": "2026-12-16T07:01:37+00:00",
+      "last_success": "2026-12-17T07:03:21+00:00",
+      "checked_at": "2026-12-17T07:03:21+00:00",
       "status": "ok",
       "error": null
     },
@@ -1488,14 +1502,21 @@ window.MARKET_DATA = {
         },
         {
           "date": "2026-08-01",
-          "value": 1572.0,
+          "value": 1558.94,
           "flag": "",
-          "trade_eur": 36908172.0,
-          "mass_t": 23478.466
+          "trade_eur": 37389817.0,
+          "mass_t": 23984.113
+        },
+        {
+          "date": "2026-09-01",
+          "value": 1395.03,
+          "flag": "",
+          "trade_eur": 50294861.0,
+          "mass_t": 36052.973
         }
       ],
-      "last_success": "2026-12-16T07:01:37+00:00",
-      "checked_at": "2026-12-16T07:01:37+00:00",
+      "last_success": "2026-12-17T07:03:21+00:00",
+      "checked_at": "2026-12-17T07:03:21+00:00",
       "status": "ok",
       "error": null
     },
@@ -1991,10 +2012,17 @@ window.MARKET_DATA = {
           "flag": "",
           "trade_eur": 28824516.0,
           "mass_t": 24720.551
+        },
+        {
+          "date": "2026-09-01",
+          "value": 1027.56,
+          "flag": "",
+          "trade_eur": 33146068.0,
+          "mass_t": 32257.146999999997
         }
       ],
-      "last_success": "2026-12-16T07:01:37+00:00",
-      "checked_at": "2026-12-16T07:01:37+00:00",
+      "last_success": "2026-12-17T07:03:21+00:00",
+      "checked_at": "2026-12-17T07:03:21+00:00",
       "status": "ok",
       "error": null
     },
@@ -2490,10 +2518,17 @@ window.MARKET_DATA = {
           "flag": "",
           "trade_eur": 9019775.0,
           "mass_t": 11097.612
+        },
+        {
+          "date": "2026-09-01",
+          "value": 862.23,
+          "flag": "",
+          "trade_eur": 9834567.0,
+          "mass_t": 11405.905
         }
       ],
-      "last_success": "2026-12-16T07:01:37+00:00",
-      "checked_at": "2026-12-16T07:01:37+00:00",
+      "last_success": "2026-12-17T07:03:21+00:00",
+      "checked_at": "2026-12-17T07:03:21+00:00",
       "status": "ok",
       "error": null
     },
@@ -2864,8 +2899,8 @@ window.MARKET_DATA = {
           "flag": "i"
         }
       ],
-      "last_success": "2026-12-16T07:01:37+00:00",
-      "checked_at": "2026-12-16T07:01:37+00:00",
+      "last_success": "2026-12-17T07:03:21+00:00",
+      "checked_at": "2026-12-17T07:03:21+00:00",
       "status": "ok",
       "error": null
     },
@@ -3236,8 +3271,8 @@ window.MARKET_DATA = {
           "flag": "i"
         }
       ],
-      "last_success": "2026-12-16T07:01:37+00:00",
-      "checked_at": "2026-12-16T07:01:37+00:00",
+      "last_success": "2026-12-17T07:03:21+00:00",
+      "checked_at": "2026-12-17T07:03:21+00:00",
       "status": "ok",
       "error": null
     },
@@ -3258,7 +3293,7 @@ window.MARKET_DATA = {
       "stale_days": 80,
       "points": [],
       "last_success": null,
-      "checked_at": "2026-12-16T07:01:37+00:00",
+      "checked_at": "2026-12-17T07:03:21+00:00",
       "status": "missing",
       "error": "Aucune observation exploitable"
     },
@@ -3629,8 +3664,8 @@ window.MARKET_DATA = {
           "flag": "i"
         }
       ],
-      "last_success": "2026-12-16T07:01:37+00:00",
-      "checked_at": "2026-12-16T07:01:37+00:00",
+      "last_success": "2026-12-17T07:03:21+00:00",
+      "checked_at": "2026-12-17T07:03:21+00:00",
       "status": "ok",
       "error": null
     },
@@ -4001,8 +4036,8 @@ window.MARKET_DATA = {
           "flag": "i"
         }
       ],
-      "last_success": "2026-12-16T07:01:37+00:00",
-      "checked_at": "2026-12-16T07:01:37+00:00",
+      "last_success": "2026-12-17T07:03:21+00:00",
+      "checked_at": "2026-12-17T07:03:21+00:00",
       "status": "ok",
       "error": null
     },
@@ -4373,8 +4408,8 @@ window.MARKET_DATA = {
           "flag": "i"
         }
       ],
-      "last_success": "2026-12-16T07:01:37+00:00",
-      "checked_at": "2026-12-16T07:01:37+00:00",
+      "last_success": "2026-12-17T07:03:21+00:00",
+      "checked_at": "2026-12-17T07:03:21+00:00",
       "status": "ok",
       "error": null
     },
@@ -4745,8 +4780,8 @@ window.MARKET_DATA = {
           "flag": "i"
         }
       ],
-      "last_success": "2026-12-16T07:01:37+00:00",
-      "checked_at": "2026-12-16T07:01:37+00:00",
+      "last_success": "2026-12-17T07:03:21+00:00",
+      "checked_at": "2026-12-17T07:03:21+00:00",
       "status": "ok",
       "error": null
     },
@@ -5117,8 +5152,8 @@ window.MARKET_DATA = {
           "flag": "i"
         }
       ],
-      "last_success": "2026-12-16T07:01:37+00:00",
-      "checked_at": "2026-12-16T07:01:37+00:00",
+      "last_success": "2026-12-17T07:03:21+00:00",
+      "checked_at": "2026-12-17T07:03:21+00:00",
       "status": "ok",
       "error": null
     },
@@ -5489,8 +5524,8 @@ window.MARKET_DATA = {
           "flag": "i"
         }
       ],
-      "last_success": "2026-12-16T07:01:37+00:00",
-      "checked_at": "2026-12-16T07:01:37+00:00",
+      "last_success": "2026-12-17T07:03:21+00:00",
+      "checked_at": "2026-12-17T07:03:21+00:00",
       "status": "ok",
       "error": null
     },
@@ -13013,10 +13048,35 @@ window.MARKET_DATA = {
           "date": "2026-12-08",
           "value": 101.36,
           "flag": ""
+        },
+        {
+          "date": "2026-12-09",
+          "value": 95.7,
+          "flag": ""
+        },
+        {
+          "date": "2026-12-10",
+          "value": 90.83,
+          "flag": ""
+        },
+        {
+          "date": "2026-12-11",
+          "value": 84.37,
+          "flag": ""
+        },
+        {
+          "date": "2026-12-14",
+          "value": 84.28,
+          "flag": ""
+        },
+        {
+          "date": "2026-12-15",
+          "value": 83.33,
+          "flag": ""
         }
       ],
-      "last_success": "2026-12-16T07:01:37+00:00",
-      "checked_at": "2026-12-16T07:01:37+00:00",
+      "last_success": "2026-12-17T07:03:21+00:00",
+      "checked_at": "2026-12-17T07:03:21+00:00",
       "status": "ok",
       "error": null
     },
@@ -20664,10 +20724,15 @@ window.MARKET_DATA = {
           "date": "2026-12-15",
           "value": 1.0733,
           "flag": "A"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 1.0704,
+          "flag": "A"
         }
       ],
-      "last_success": "2026-12-16T07:01:37+00:00",
-      "checked_at": "2026-12-16T07:01:37+00:00",
+      "last_success": "2026-12-17T07:03:21+00:00",
+      "checked_at": "2026-12-17T07:03:21+00:00",
       "status": "ok",
       "error": null
     },
@@ -28317,8 +28382,8 @@ window.MARKET_DATA = {
           "flag": "A"
         }
       ],
-      "last_success": "2026-12-16T07:01:37+00:00",
-      "checked_at": "2026-12-16T07:01:37+00:00",
+      "last_success": "2026-12-17T07:03:21+00:00",
+      "checked_at": "2026-12-17T07:03:21+00:00",
       "status": "ok",
       "error": null
     }

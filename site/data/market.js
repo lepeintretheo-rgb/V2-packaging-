@@ -1,5 +1,5 @@
 window.MARKET_DATA = {
-  "generated_at": "2026-12-21T07:29:34+00:00",
+  "generated_at": "2026-12-22T07:10:36+00:00",
   "demo": false,
   "series": [
     {
@@ -503,8 +503,8 @@ window.MARKET_DATA = {
           "mass_t": 38590.590000000004
         }
       ],
-      "last_success": "2026-12-21T07:29:34+00:00",
-      "checked_at": "2026-12-21T07:29:34+00:00",
+      "last_success": "2026-12-22T07:10:36+00:00",
+      "checked_at": "2026-12-22T07:10:36+00:00",
       "status": "ok",
       "error": null
     },
@@ -1009,8 +1009,8 @@ window.MARKET_DATA = {
           "mass_t": 42208.139
         }
       ],
-      "last_success": "2026-12-21T07:29:34+00:00",
-      "checked_at": "2026-12-21T07:29:34+00:00",
+      "last_success": "2026-12-22T07:10:36+00:00",
+      "checked_at": "2026-12-22T07:10:36+00:00",
       "status": "ok",
       "error": null
     },
@@ -1515,8 +1515,8 @@ window.MARKET_DATA = {
           "mass_t": 36052.973
         }
       ],
-      "last_success": "2026-12-21T07:29:34+00:00",
-      "checked_at": "2026-12-21T07:29:34+00:00",
+      "last_success": "2026-12-22T07:10:36+00:00",
+      "checked_at": "2026-12-22T07:10:36+00:00",
       "status": "ok",
       "error": null
     },
@@ -2021,8 +2021,8 @@ window.MARKET_DATA = {
           "mass_t": 32257.146999999997
         }
       ],
-      "last_success": "2026-12-21T07:29:34+00:00",
-      "checked_at": "2026-12-21T07:29:34+00:00",
+      "last_success": "2026-12-22T07:10:36+00:00",
+      "checked_at": "2026-12-22T07:10:36+00:00",
       "status": "ok",
       "error": null
     },
@@ -2527,10 +2527,10 @@ window.MARKET_DATA = {
           "mass_t": 11405.905
         }
       ],
-      "last_success": "2026-12-20T06:57:10+00:00",
-      "checked_at": "2026-12-21T07:29:34+00:00",
-      "status": "cached",
-      "error": "Requete impossible: HTTP Error 500: Internal Server Error"
+      "last_success": "2026-12-22T07:10:36+00:00",
+      "checked_at": "2026-12-22T07:10:36+00:00",
+      "status": "ok",
+      "error": null
     },
     {
       "id": "resins",
@@ -2899,8 +2899,8 @@ window.MARKET_DATA = {
           "flag": "i"
         }
       ],
-      "last_success": "2026-12-21T07:29:34+00:00",
-      "checked_at": "2026-12-21T07:29:34+00:00",
+      "last_success": "2026-12-22T07:10:36+00:00",
+      "checked_at": "2026-12-22T07:10:36+00:00",
       "status": "ok",
       "error": null
     },
@@ -3271,8 +3271,8 @@ window.MARKET_DATA = {
           "flag": "i"
         }
       ],
-      "last_success": "2026-12-21T07:29:34+00:00",
-      "checked_at": "2026-12-21T07:29:34+00:00",
+      "last_success": "2026-12-22T07:10:36+00:00",
+      "checked_at": "2026-12-22T07:10:36+00:00",
       "status": "ok",
       "error": null
     },
@@ -3293,7 +3293,7 @@ window.MARKET_DATA = {
       "stale_days": 80,
       "points": [],
       "last_success": null,
-      "checked_at": "2026-12-21T07:29:34+00:00",
+      "checked_at": "2026-12-22T07:10:36+00:00",
       "status": "missing",
       "error": "Aucune observation exploitable"
     },
@@ -3664,8 +3664,8 @@ window.MARKET_DATA = {
           "flag": "i"
         }
       ],
-      "last_success": "2026-12-21T07:29:34+00:00",
-      "checked_at": "2026-12-21T07:29:34+00:00",
+      "last_success": "2026-12-22T07:10:36+00:00",
+      "checked_at": "2026-12-22T07:10:36+00:00",
       "status": "ok",
       "error": null
     },
@@ -4036,8 +4036,8 @@ window.MARKET_DATA = {
           "flag": "i"
         }
       ],
-      "last_success": "2026-12-21T07:29:34+00:00",
-      "checked_at": "2026-12-21T07:29:34+00:00",
+      "last_success": "2026-12-22T07:10:36+00:00",
+      "checked_at": "2026-12-22T07:10:36+00:00",
       "status": "ok",
       "error": null
     },
@@ -4408,8 +4408,8 @@ window.MARKET_DATA = {
           "flag": "i"
         }
       ],
-      "last_success": "2026-12-21T07:29:34+00:00",
-      "checked_at": "2026-12-21T07:29:34+00:00",
+      "last_success": "2026-12-22T07:10:36+00:00",
+      "checked_at": "2026-12-22T07:10:36+00:00",
       "status": "ok",
       "error": null
     },
@@ -4780,8 +4780,8 @@ window.MARKET_DATA = {
           "flag": "i"
         }
       ],
-      "last_success": "2026-12-21T07:29:34+00:00",
-      "checked_at": "2026-12-21T07:29:34+00:00",
+      "last_success": "2026-12-22T07:10:36+00:00",
+      "checked_at": "2026-12-22T07:10:36+00:00",
       "status": "ok",
       "error": null
     },
@@ -5152,8 +5152,8 @@ window.MARKET_DATA = {
           "flag": "i"
         }
       ],
-      "last_success": "2026-12-21T07:29:34+00:00",
-      "checked_at": "2026-12-21T07:29:34+00:00",
+      "last_success": "2026-12-22T07:10:36+00:00",
+      "checked_at": "2026-12-22T07:10:36+00:00",
       "status": "ok",
       "error": null
     },
@@ -5524,8 +5524,8 @@ window.MARKET_DATA = {
           "flag": "i"
         }
       ],
-      "last_success": "2026-12-21T07:29:34+00:00",
-      "checked_at": "2026-12-21T07:29:34+00:00",
+      "last_success": "2026-12-22T07:10:36+00:00",
+      "checked_at": "2026-12-22T07:10:36+00:00",
       "status": "ok",
       "error": null
     },
@@ -13075,10 +13075,10 @@ window.MARKET_DATA = {
           "flag": ""
         }
       ],
-      "last_success": "2026-12-20T06:57:10+00:00",
-      "checked_at": "2026-12-21T07:29:34+00:00",
-      "status": "cached",
-      "error": "Requete impossible: HTTP Error 403: Forbidden"
+      "last_success": "2026-12-22T07:10:36+00:00",
+      "checked_at": "2026-12-22T07:10:36+00:00",
+      "status": "ok",
+      "error": null
     },
     {
       "id": "eur_usd",
@@ -20741,8 +20741,8 @@ window.MARKET_DATA = {
           "flag": "A"
         }
       ],
-      "last_success": "2026-12-21T07:29:34+00:00",
-      "checked_at": "2026-12-21T07:29:34+00:00",
+      "last_success": "2026-12-22T07:10:36+00:00",
+      "checked_at": "2026-12-22T07:10:36+00:00",
       "status": "ok",
       "error": null
     },
@@ -28407,8 +28407,8 @@ window.MARKET_DATA = {
           "flag": "A"
         }
       ],
-      "last_success": "2026-12-21T07:29:34+00:00",
-      "checked_at": "2026-12-21T07:29:34+00:00",
+      "last_success": "2026-12-22T07:10:36+00:00",
+      "checked_at": "2026-12-22T07:10:36+00:00",
       "status": "ok",
       "error": null
     }
